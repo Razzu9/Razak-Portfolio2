@@ -63,7 +63,7 @@ export default function Navigation() {
           {/* Logo */}
           <button
             onClick={() => scrollToSection('#home')}
-            className="text-xl xl:text-2xl font-extrabold tracking-wide text-primary hover:scale-110 transition-transform duration-300"
+            className="text-xl xl:text-2xl font-extrabold tracking-wide text-rose-600 hover:scale-110 transition-transform duration-300"
           >
             NVK
           </button>
@@ -76,15 +76,15 @@ export default function Navigation() {
                 onClick={() => scrollToSection(item.href)}
                 className={`relative text-sm font-medium transition-all duration-300 ${
                   activeSection === item.href.substring(1)
-                    ? 'text-primary'
-                    : 'text-foreground/80 hover:text-primary'
+                    ? 'text-rose-600'
+                    : 'text-foreground/80 hover:text-rose-600'
                 }`}
               >
                 {item.name}
 
                 {/* Underline animation */}
                 <span
-                  className={`absolute left-0 right-0 -bottom-2 mx-auto h-0.5 rounded-full bg-primary transition-all duration-300 ${
+                  className={`absolute left-0 right-0 -bottom-2 mx-auto h-0.5 rounded-full bg-rose-500 transition-all duration-300 ${
                     activeSection === item.href.substring(1)
                       ? 'w-full opacity-100'
                       : 'w-0 opacity-0 group-hover:w-full'
@@ -113,8 +113,8 @@ export default function Navigation() {
                     onClick={() => scrollToSection(item.href)}
                     className={`text-lg text-left px-2 py-2 rounded-md transition-all duration-300 ${
                       activeSection === item.href.substring(1)
-                        ? 'text-primary bg-primary/10 font-semibold'
-                        : 'text-foreground/70 hover:bg-accent hover:text-primary'
+                        ? 'text-rose-600 bg-rose-100 font-semibold'
+                        : 'text-foreground/70 hover:bg-rose-50 hover:text-rose-600'
                     }`}
                   >
                     {item.name}

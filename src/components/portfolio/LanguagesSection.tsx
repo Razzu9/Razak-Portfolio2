@@ -9,7 +9,7 @@ const languages = [
 
 export default function LanguagesSection() {
   return (
-    <section id="languages" className="py-16 xl:py-24 px-4 xl:px-8 bg-gradient-to-r from-indigo-50 via-white to-purple-50">
+    <section id="languages" className="py-16 xl:py-24 px-4 xl:px-8 bg-gradient-to-r from-green-50 via-white to-yellow-50">
       <div className="container mx-auto">
         <div className="max-w-4xl mx-auto space-y-10">
 
@@ -18,7 +18,7 @@ export default function LanguagesSection() {
             <h2 className="text-3xl xl:text-4xl font-bold text-foreground animate-fade-in">
               Languages
             </h2>
-            <div className="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+            <div className="w-20 h-1 bg-gradient-to-r from-green-500 to-yellow-500 mx-auto rounded-full"></div>
           </div>
 
           {/* Cards */}
@@ -26,13 +26,13 @@ export default function LanguagesSection() {
             {languages.map((lang, i) => (
               <Card
                 key={lang.name}
-                className="border-2 hover:border-primary transition-all duration-500 hover:shadow-lg hover:-translate-y-1 animate-slide-up"
+                className="border-2 hover:border-green-400 transition-all duration-500 hover:shadow-lg hover:-translate-y-1 animate-slide-up bg-gradient-to-br from-white to-yellow-50"
                 style={{ animationDelay: `${i * 150}ms` }}
               >
                 <CardContent className="p-6">
                   <div className="flex gap-4 items-start">
-                    <div className="p-3 bg-primary/10 rounded-xl animate-pulse">
-                      <Languages className="w-6 h-6 text-primary" />
+                    <div className="p-3 bg-green-100 rounded-xl animate-pulse">
+                      <Languages className="w-6 h-6 text-green-600" />
                     </div>
 
                     <div className="flex-1 space-y-3">
@@ -43,7 +43,7 @@ export default function LanguagesSection() {
 
                       <Progress value={lang.proficiency} className="h-2" />
 
-                      <p className="text-sm font-medium text-primary">
+                      <p className="text-sm font-medium text-green-600">
                         {lang.proficiency}% Proficiency
                       </p>
                     </div>

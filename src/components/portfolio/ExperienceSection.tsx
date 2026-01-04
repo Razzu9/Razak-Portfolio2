@@ -35,7 +35,7 @@ const experiences = [
 
 export default function ExperienceSection() {
   return (
-    <section id="experience" className="py-16 xl:py-24 px-4 xl:px-8 bg-accent/30">
+    <section id="experience" className="py-16 xl:py-24 px-4 xl:px-8 bg-gradient-to-br from-teal-50 via-teal-100 to-lime-50">
       <div className="container mx-auto">
         <div className="max-w-5xl mx-auto space-y-8 xl:space-y-12">
 
@@ -56,7 +56,7 @@ export default function ExperienceSection() {
               initial={{ width: 0 }}
               whileInView={{ width: '80px' }}
               transition={{ duration: 0.6 }}
-              className="h-1 bg-primary mx-auto rounded-full"
+              className="h-1 bg-gradient-to-r from-teal-500 to-lime-500 mx-auto rounded-full"
             />
 
             <p className="text-base xl:text-lg text-muted-foreground mt-4">
@@ -74,7 +74,7 @@ export default function ExperienceSection() {
                 transition={{ duration: 0.5, delay: index * 0.15 }}
                 viewport={{ once: true }}
               >
-                <Card className="border-2 hover:border-primary transition-all duration-300 hover:shadow-xl hover:-translate-y-1 bg-white/80 backdrop-blur-md">
+                <Card className="border-2 hover:border-teal-400 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 bg-gradient-to-br from-white to-lime-50 backdrop-blur-md">
 
                   <CardHeader>
                     <div className="flex flex-col xl:flex-row xl:items-start xl:justify-between gap-4">
@@ -91,20 +91,20 @@ export default function ExperienceSection() {
                               href={exp.website}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="text-primary hover:text-secondary transition-colors"
+                              className="text-teal-600 hover:text-lime-600 transition-colors"
                             >
                               <ExternalLink className="h-5 w-5" />
                             </a>
                           )}
 
                           {exp.current && (
-                            <Badge className="bg-primary text-primary-foreground animate-pulse">
+                            <Badge className="bg-gradient-to-r from-teal-500 to-lime-500 text-white animate-pulse">
                               Current
                             </Badge>
                           )}
                         </div>
 
-                        <div className="flex items-center gap-2 text-lg font-semibold text-secondary">
+                        <div className="flex items-center gap-2 text-lg font-semibold text-lime-600">
                           <Briefcase className="h-5 w-5" />
                           {exp.role}
                         </div>
@@ -128,7 +128,7 @@ export default function ExperienceSection() {
                           viewport={{ once: true }}
                           className="flex items-start gap-3 text-foreground/90"
                         >
-                          <span className="text-primary mt-1.5">•</span>
+                          <span className="text-teal-600 mt-1.5">•</span>
                           <span className="text-sm xl:text-base">{r}</span>
                         </motion.li>
                       ))}

@@ -28,14 +28,14 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="bg-card/70 backdrop-blur-xl border-t border-border relative overflow-hidden">
+    <footer className="bg-gradient-to-br from-violet-50 via-pink-50 to-purple-50 backdrop-blur-xl border-t border-violet-200 relative overflow-hidden">
 
       {/* Soft animated gradient */}
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 0.4 }}
         transition={{ duration: 1.2 }}
-        className="absolute inset-0 bg-gradient-to-tr from-primary/10 via-secondary/10 to-transparent pointer-events-none"
+        className="absolute inset-0 bg-gradient-to-tr from-violet-100 via-pink-100 to-transparent pointer-events-none"
       />
 
       <div className="container mx-auto px-4 xl:px-8 py-10 xl:py-14 relative">
@@ -50,7 +50,7 @@ export default function Footer() {
 
           {/* Brand Section */}
           <div className="space-y-4">
-            <h3 className="text-xl font-bold text-primary">
+            <h3 className="text-xl font-bold text-violet-600">
               Naga Veerendra Kumar Kambala
             </h3>
 
@@ -86,9 +86,9 @@ export default function Footer() {
                   aria-label={label}
                   whileHover={{ scale: 1.15, rotate: 3 }}
                   whileTap={{ scale: 0.9 }}
-                  className="p-2 bg-primary/10 rounded-xl border border-primary/20 hover:bg-primary/20 hover:shadow-lg transition-all"
+                  className="p-2 bg-violet-100 rounded-xl border border-violet-200 hover:bg-pink-100 hover:shadow-lg transition-all"
                 >
-                  <Icon className="h-5 w-5 text-primary" />
+                  <Icon className="h-5 w-5 text-violet-600" />
                 </motion.a>
               ))}
 
@@ -112,7 +112,7 @@ export default function Footer() {
                     e.preventDefault();
                     scrollToSection(link.href);
                   }}
-                  className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                  className="text-sm text-muted-foreground hover:text-pink-600 transition-colors"
                 >
                   {link.name}
                 </motion.a>
@@ -131,14 +131,14 @@ export default function Footer() {
 
               <a
                 href="mailto:kambalanaga18@gmail.com"
-                className="block hover:text-primary transition-colors"
+                className="block hover:text-violet-600 transition-colors"
               >
                 kambalanaga18@gmail.com
               </a>
 
               <a
                 href="tel:+916281825284"
-                className="block hover:text-primary transition-colors"
+                className="block hover:text-pink-600 transition-colors"
               >
                 +91 6281825284
               </a>
@@ -152,7 +152,7 @@ export default function Footer() {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           transition={{ duration: 0.8 }}
-          className="mt-10 pt-8 border-t border-border text-center"
+          className="mt-10 pt-8 border-t border-violet-200 text-center"
         >
           <p className="text-sm text-muted-foreground">
             © {currentYear} Naga Veerendra Kumar Kambala. All rights reserved.

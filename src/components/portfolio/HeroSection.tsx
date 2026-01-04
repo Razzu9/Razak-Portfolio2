@@ -24,27 +24,27 @@ export default function HeroSection() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center justify-center px-4 xl:px-8 pt-20 overflow-hidden"
+      className="relative min-h-screen flex items-center justify-center px-4 xl:px-8 pt-20 overflow-hidden bg-gradient-to-br from-blue-50 via-white to-sky-50"
     >
       {/* Soft gradient glow background */}
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 0.5 }}
         transition={{ duration: 1.2 }}
-        className="absolute inset-0 bg-gradient-to-tr from-primary/10 via-transparent to-secondary/10"
+        className="absolute inset-0 bg-gradient-to-tr from-blue-100/20 via-transparent to-sky-100/20"
       />
 
       {/* Floating blur circles */}
       <motion.div
         animate={{ y: [0, 15, 0] }}
         transition={{ repeat: Infinity, duration: 6 }}
-        className="absolute top-20 left-10 w-40 h-40 bg-primary/10 blur-3xl rounded-full"
+        className="absolute top-20 left-10 w-40 h-40 bg-blue-200/20 blur-3xl rounded-full"
       />
 
       <motion.div
         animate={{ y: [0, -15, 0] }}
         transition={{ repeat: Infinity, duration: 7 }}
-        className="absolute bottom-20 right-10 w-40 h-40 bg-secondary/10 blur-3xl rounded-full"
+        className="absolute bottom-20 right-10 w-40 h-40 bg-sky-200/20 blur-3xl rounded-full"
       />
 
       <div className="container mx-auto relative">
@@ -75,7 +75,7 @@ export default function HeroSection() {
               initial={{ backgroundSize: "0% 100%" }}
               animate={{ backgroundSize: "100% 100%" }}
               transition={{ duration: 1, delay: 0.4 }}
-              className="text-primary bg-to-r from-primary/40 to-secondary/40 bg-[length:0%_100%] bg-no-repeat"
+              className="text-blue-600 bg-to-r from-blue-400/40 to-sky-400/40 bg-[length:0%_100%] bg-no-repeat"
             >
               KAMBALA
             </motion.span>
@@ -87,7 +87,7 @@ export default function HeroSection() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="text-xl xl:text-3xl font-semibold text-secondary"
+            className="text-xl xl:text-3xl font-semibold text-sky-600"
           >
             Frontend Developer
           </motion.h2>
@@ -116,7 +116,7 @@ export default function HeroSection() {
               <Button
                 size="lg"
                 onClick={scrollToContact}
-                className="w-full xl:w-auto gap-2 shadow-md hover:shadow-primary/30 transition-all"
+                className="w-full xl:w-auto gap-2 shadow-md hover:shadow-blue-300/30 transition-all bg-gradient-to-r from-blue-500 to-sky-500 hover:from-sky-500 hover:to-blue-500"
               >
                 <Mail className="h-5 w-5" />
                 Contact Me
@@ -128,7 +128,7 @@ export default function HeroSection() {
                 size="lg"
                 variant="outline"
                 onClick={handleDownloadResume}
-                className="w-full xl:w-auto gap-2 border-primary/30 hover:bg-primary/10 transition-all"
+                className="w-full xl:w-auto gap-2 border-blue-300/30 hover:bg-blue-50 transition-all"
               >
                 <Download className="h-5 w-5" />
                 Download Resume

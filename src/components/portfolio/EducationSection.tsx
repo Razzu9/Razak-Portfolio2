@@ -20,7 +20,7 @@ export default function EducationSection() {
   return (
     <section
       id="education"
-      className="py-16 xl:py-24 px-4 xl:px-8 bg-gradient-to-br from-indigo-50 via-indigo-100 to-purple-50 animate-in fade-in duration-700"
+      className="py-16 xl:py-24 px-4 xl:px-8 bg-gradient-to-br from-orange-50 via-orange-100 to-red-50 animate-in fade-in duration-700"
     >
       <div className="container mx-auto">
         <div className="max-w-5xl mx-auto space-y-8 xl:space-y-12">
@@ -31,7 +31,7 @@ export default function EducationSection() {
               Education
             </h2>
 
-            <div className="w-16 xl:w-20 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto rounded-full animate-pulse" />
+            <div className="w-16 xl:w-20 h-1 bg-gradient-to-r from-orange-500 to-red-500 mx-auto rounded-full animate-pulse" />
 
             <p className="text-base xl:text-lg text-muted-foreground mt-4">
               My academic background and qualifications
@@ -43,13 +43,13 @@ export default function EducationSection() {
             {education.map((edu, index) => (
               <Card
                 key={edu.institution}
-                className="border-2 transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl hover:border-purple-400 bg-gradient-to-br from-indigo-50 to-purple-50 animate-in slide-in-from-bottom-6"
+                className="border-2 transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl hover:border-red-400 bg-gradient-to-br from-orange-50 to-red-50 animate-in slide-in-from-bottom-6"
                 style={{ animationDelay: `${index * 150}ms` }}
               >
                 <CardHeader>
                   <div className="flex items-start gap-3">
-                    <div className="p-3 bg-indigo-100 rounded-lg transition-all duration-500 group-hover:bg-indigo-200">
-                      <GraduationCap className="h-6 w-6 text-indigo-600 transition-all duration-500 group-hover:scale-110" />
+                    <div className="p-3 bg-orange-100 rounded-lg transition-all duration-500 group-hover:bg-orange-200">
+                      <GraduationCap className="h-6 w-6 text-orange-600 transition-all duration-500 group-hover:scale-110" />
                     </div>
 
                     <div className="flex-1 space-y-1">
@@ -67,7 +67,7 @@ export default function EducationSection() {
 
                 <CardContent className="space-y-2">
                   <div className="space-y-1">
-                    <p className="text-base xl:text-lg font-semibold bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent">
+                    <p className="text-base xl:text-lg font-semibold bg-gradient-to-r from-orange-500 to-red-500 bg-clip-text text-transparent">
                       {edu.degree}
                     </p>
 

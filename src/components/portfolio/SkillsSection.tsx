@@ -7,25 +7,25 @@ const skillCategories = [
     title: "Core Technologies",
     icon: Code2,
     skills: ["HTML5", "CSS3", "JavaScript", "React.js"],
-    color: "text-primary",
+    color: "text-magenta-600",
   },
   {
     title: "Styling Frameworks",
     icon: Palette,
     skills: ["Tailwind CSS", "Bootstrap"],
-    color: "text-secondary",
+    color: "text-purple-600",
   },
   {
     title: "Development Tools",
     icon: Wrench,
     skills: ["VS Code", "API Integration"],
-    color: "text-chart-3",
+    color: "text-pink-600",
   },
   {
     title: "Version Control",
     icon: GitBranch,
     skills: ["Git", "GitHub"],
-    color: "text-chart-4",
+    color: "text-violet-600",
   },
 ];
 
@@ -33,7 +33,7 @@ export default function SkillsSection() {
   return (
     <section
       id="skills"
-      className="py-16 xl:py-24 px-4 xl:px-8 bg-gradient-to-b from-background to-accent/20"
+      className="py-16 xl:py-24 px-4 xl:px-8 bg-gradient-to-br from-magenta-50 via-white to-purple-50"
     >
       <div className="container mx-auto">
         <div className="max-w-6xl mx-auto space-y-12">
@@ -45,7 +45,7 @@ export default function SkillsSection() {
             </h2>
 
             <div className="relative w-20 mx-auto">
-              <div className="h-1 bg-primary rounded-full animate-width" />
+              <div className="h-1 bg-gradient-to-r from-magenta-500 to-purple-500 rounded-full animate-width" />
             </div>
 
             <p className="text-base xl:text-lg text-muted-foreground">
@@ -61,12 +61,12 @@ export default function SkillsSection() {
               return (
                 <Card
                   key={category.title}
-                  className="border-2 hover:border-primary transition-all duration-500 hover:shadow-2xl hover:-translate-y-1 animate-slideUp"
+                  className="border-2 hover:border-magenta-400 transition-all duration-500 hover:shadow-2xl hover:-translate-y-1 animate-slideUp bg-gradient-to-br from-white to-purple-50"
                   style={{ animationDelay: `${index * 150}ms` }}
                 >
                   <CardContent className="p-6">
                     <div className="flex items-start gap-4">
-                      <div className={`${category.color} bg-accent p-3 rounded-xl`}>
+                      <div className={`${category.color} bg-magenta-100 p-3 rounded-xl`}>
                         <Icon className="w-6 h-6" />
                       </div>
 
@@ -80,7 +80,7 @@ export default function SkillsSection() {
                             <Badge
                               key={skill}
                               variant="secondary"
-                              className="text-sm px-3 py-1 hover:scale-110 transition transform duration-300 cursor-default"
+                              className="text-sm px-3 py-1 hover:scale-110 transition transform duration-300 cursor-default hover:bg-magenta-50"
                             >
                               {skill}
                             </Badge>
@@ -95,7 +95,7 @@ export default function SkillsSection() {
           </div>
 
           {/* All Skills */}
-          <Card className="bg-primary/5 border-primary/20 animate-fadeIn">
+          <Card className="bg-magenta-50 border-magenta-200 animate-fadeIn">
             <CardContent className="p-8">
               <h3 className="text-lg xl:text-xl font-semibold text-center mb-6">
                 Complete Skill Set
@@ -107,7 +107,7 @@ export default function SkillsSection() {
                   .map((skill) => (
                     <Badge
                       key={skill}
-                      className="px-4 py-2 bg-primary text-primary-foreground hover:bg-primary/90 hover:-translate-y-1 transition-all duration-300"
+                      className="px-4 py-2 bg-gradient-to-r from-magenta-500 to-purple-500 text-red-800 hover:from-purple-500 hover:to-magenta-500 hover:-translate-y-1 transition-all duration-300"
                     >
                       {skill}
                     </Badge>
