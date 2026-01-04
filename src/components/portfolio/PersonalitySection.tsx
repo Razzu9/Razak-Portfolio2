@@ -1,5 +1,5 @@
-import { Card, CardContent } from '@/components/ui/card';
 import { Lightbulb, BookOpen, Target } from 'lucide-react';
+import { motion } from 'framer-motion';
 
 const traits = [
   {
@@ -7,79 +7,107 @@ const traits = [
     description:
       'Driven by passion and commitment to continuous improvement and excellence in every project.',
     icon: Target,
-    color: 'from-amber-400/70 to-amber-500',
   },
   {
     title: 'Continuous Learner',
     description:
       'Always exploring new technologies and best practices to stay current in the evolving tech landscape.',
     icon: BookOpen,
-    color: 'from-orange-400/70 to-orange-500',
   },
   {
     title: 'Problem Solving & Attention to Detail',
     description:
       'Analytical mindset with keen eye for detail, ensuring high-quality, bug-free solutions.',
     icon: Lightbulb,
-    color: 'from-yellow-400/70 to-yellow-500',
   },
 ];
 
 export default function PersonalitySection() {
   return (
-    <section className="py-16 xl:py-24 px-4 xl:px-8 bg-gradient-to-br from-amber-50 via-white to-orange-50">
-      <div className="container mx-auto">
-        <div className="max-w-6xl mx-auto space-y-8 xl:space-y-12">
+    <section
+      id="personality"
+      className="py-20 xl:py-32 px-4 xl:px-8 relative overflow-hidden"
+    >
+      {/* Unified Animated Gradient Background */}
+      <div className="absolute inset-0 z-0">
+        <div
+          className="absolute inset-0 bg-gradient-to-r from-indigo-900 via-purple-900 to-pink-900 bg-[length:400%_400%] animate-gradient-slow"
+        />
+        <div className="absolute inset-0 bg-black/40" />
+      </div>
 
-          {/* Title */}
-          <div className="text-center space-y-2">
-            <h2 className="text-2xl xl:text-4xl font-bold text-foreground">
+      {/* Consistent Floating Orbs */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none z-10">
+        <div className="absolute top-0 left-0 w-96 h-96 bg-indigo-600/30 rounded-full blur-3xl animate-pulse" />
+        <div className="absolute bottom-0 right-0 w-80 h-80 bg-purple-600/30 rounded-full blur-3xl animate-pulse delay-700" />
+        <div className="absolute top-1/4 left-1/3 w-72 h-72 bg-pink-600/20 rounded-full blur-3xl animate-ping delay-300" />
+        <div className="absolute bottom-1/3 right-1/4 w-96 h-96 bg-teal-600/20 rounded-full blur-3xl animate-pulse delay-1500" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-purple-500/15 rounded-full blur-3xl animate-pulse delay-1000" />
+      </div>
+
+      <div className="container mx-auto relative z-20">
+        <div className="max-w-6xl mx-auto space-y-16 xl:space-y-20">
+
+          {/* Section Title */}
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            viewport={{ once: true }}
+            className="text-center space-y-6"
+          >
+            <h2 className="text-5xl xl:text-7xl font-extrabold bg-gradient-to-r from-indigo-300 via-purple-300 to-pink-300 bg-clip-text text-transparent drop-shadow-2xl animate-text-gradient">
               Personality Traits
             </h2>
-            <div className="w-16 xl:w-20 h-1 bg-gradient-to-r from-amber-500 to-orange-500 mx-auto rounded-full" />
-            <p className="text-base xl:text-lg text-muted-foreground mt-4">
-              What makes me unique as a developer
+            <div className="w-40 xl:w-52 h-2 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 mx-auto rounded-full shadow-2xl shadow-purple-500/60 animate-pulse" />
+            <p className="text-lg xl:text-xl text-gray-200 max-w-3xl mx-auto font-light">
+              What drives me as a developer and professional
             </p>
-          </div>
+          </motion.div>
 
-          {/* Grid */}
-          <div className="grid grid-cols-1 xl:grid-cols-3 gap-6">
+          {/* Boxless Horizontal Trait Items */}
+          <div className="flex flex-col md:flex-row items-center justify-center gap-10 xl:gap-16">
             {traits.map((trait, index) => {
               const Icon = trait.icon;
+
               return (
-                <Card
+                <motion.div
                   key={trait.title}
-                  className="group relative border-2 hover:shadow-2xl hover:-translate-y-1 transition-all duration-500 bg-gradient-to-br from-white to-orange-50 backdrop-blur"
-                  style={{ animationDelay: `${index * 120}ms` }}
+                  initial={{ opacity: 0, y: 60 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.7, delay: index * 0.15 }}
+                  viewport={{ once: true }}
+                  className="group relative w-full max-w-md"
                 >
-                  {/* Gradient glow border */}
-                  <div
-                    className={`absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-xl bg-gradient-to-br ${trait.color} blur-lg`}
-                  />
+                  {/* Soft Floating Glow */}
+                  <div className="absolute -inset-6 bg-gradient-to-br from-indigo-500/10 via-purple-500/10 to-pink-500/10 blur-3xl opacity-60 group-hover:opacity-80 transition-opacity duration-1000" />
+                  <div className="absolute -inset-10 bg-gradient-to-tr from-purple-600/5 to-teal-600/5 blur-3xl opacity-40" />
 
-                  <CardContent className="relative p-6 space-y-4 text-center z-10">
-
-                    {/* Icon */}
-                    <div className="mx-auto p-4 bg-amber-100 rounded-full w-fit group-hover:scale-110 transition-transform duration-300">
-                      <Icon className="h-8 w-8 text-amber-600 group-hover:animate-pulse" />
+                  <div className="relative flex flex-col items-center text-center space-y-8 p-8 xl:p-10">
+                    {/* Smaller Icon */}
+                    <div className="p-5 rounded-3xl bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 shadow-2xl transition-all duration-700 group-hover:scale-110 group-hover:rotate-12">
+                      <Icon className="h-14 w-14 text-white" />
                     </div>
 
-                    {/* Title */}
-                    <h3 className="text-lg xl:text-xl font-semibold text-foreground">
+                    <h3 className="text-2xl xl:text-3xl font-bold text-white drop-shadow-xl">
                       {trait.title}
                     </h3>
 
-                    {/* Description */}
-                    <p className="text-sm xl:text-base text-muted-foreground leading-relaxed">
+                    <p className="text-base xl:text-lg text-gray-200 leading-relaxed max-w-sm">
                       {trait.description}
                     </p>
-                  </CardContent>
-                </Card>
+                  </div>
+                </motion.div>
               );
             })}
           </div>
         </div>
       </div>
+
+      {/* Keyframes (ensure in globals.css) */}
+      {/* @keyframes gradient { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } } */}
+      {/* .animate-gradient-slow { animation: gradient 25s ease infinite; background-size: 400% 400%; } */}
+      {/* .animate-text-gradient { animation: gradient 18s ease infinite; background-size: 400% 400%; } */}
     </section>
   );
 }
