@@ -4,30 +4,43 @@ import { motion } from 'framer-motion';
 
 const experiences = [
   {
-    company: 'Elbert',
-    website: 'https://elberttech.com/',
-    role: 'INTERN',
-    duration: 'FEB 2025 - PRESENT',
-    current: true,
+    company: 'Personal Project',
+    role: 'Vehicle Safety System & Locater',
+    duration: '2023-2024',
+    current: false,
     responsibilities: [
-      'Developed and maintained responsive user interfaces using HTML5, CSS3, and Bootstrap',
-      'Collaborated with UI/UX designers to translate design mockups into interactive web pages',
-      'Implemented dynamic content using JavaScript and React (JSX, props, state management)',
-      'Assisted in debugging, optimizing page performance, and ensuring web accessibility standards',
-      'Participated in code reviews and agile sprint meetings',
-      'Gained exposure to Git version control and deployment practices'
+      'Developed a comprehensive vehicle safety and location tracking system',
+      'Implemented embedded systems design using Arduino or Raspberry Pi',
+      'Integrated GPS and GSM technology for real-time location tracking',
+      'Built web interface using React or Angular for system monitoring',
+      'Utilized Python and MATLAB libraries (NumPy, Pandas) for data processing and analysis',
+      'Ensured system reliability and real-time data transmission'
     ]
   },
   {
-    company: 'Anurag-ERP',
-    role: 'Front-End Developer',
-    duration: 'Previous Experience',
+    company: 'Personal Project',
+    role: 'Background-color-changer Website',
+    duration: '2023',
     current: false,
     responsibilities: [
-      'Oversaw content creation for various platforms',
-      'Collaborated with internal teams and external agencies for brand consistency',
-      'Developed and maintained frontend components for ERP system',
-      'Ensured responsive design across multiple devices'
+      'Created an interactive web application that changes background color on button click',
+      'Developed responsive user interface using HTML5 and CSS3',
+      'Implemented dynamic functionality with JavaScript for color transitions',
+      'Ensured cross-browser compatibility and smooth user experience',
+      'Applied modern web development best practices'
+    ]
+  },
+  {
+    company: 'SPYPRO SECURITY SOLUTIONS Pvt. Ltd',
+    role: 'Data Science Intern',
+    duration: 'Oct-Dec 2023',
+    current: false,
+    responsibilities: [
+      'Completed comprehensive Data Science training and certification program',
+      'Learned advanced data analysis techniques and machine learning algorithms',
+      'Applied data science methodologies to real-world security scenarios',
+      'Developed skills in data visualization and predictive modeling',
+      'Gained hands-on experience with industry-standard data science tools'
     ]
   }
 ];
@@ -67,11 +80,11 @@ export default function ExperienceSection() {
             className="text-center space-y-6"
           >
             <h2 className="text-5xl xl:text-7xl font-extrabold bg-gradient-to-r from-indigo-300 via-purple-300 to-pink-300 bg-clip-text text-transparent drop-shadow-2xl animate-text-gradient">
-              Work Experience
+              Projects & Experience
             </h2>
             <div className="w-40 xl:w-52 h-2 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 mx-auto rounded-full shadow-2xl shadow-purple-500/60 animate-pulse" />
             <p className="text-lg xl:text-xl text-gray-200 max-w-3xl mx-auto font-light">
-              My professional journey and key contributions
+              My projects and professional experience
             </p>
           </motion.div>
 
@@ -105,16 +118,7 @@ export default function ExperienceSection() {
                             {exp.company}
                           </h3>
 
-                          {exp.website && (
-                            <a
-                              href={exp.website}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="text-purple-300 hover:text-pink-300 transition-colors"
-                            >
-                              <ExternalLink className="h-5 w-5" />
-                            </a>
-                          )}
+
 
                           {exp.current && (
                             <Badge className="bg-gradient-to-r from-indigo-500 to-purple-500 text-white shadow-lg animate-pulse">

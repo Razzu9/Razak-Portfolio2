@@ -56,29 +56,22 @@ export default function ProfileSection() {
               <p>
                 I am a{' '}
                 <span className="font-bold text-purple-300 drop-shadow-md">
-                  self-motivated
+                  highly motivated
                 </span>{' '}
-                and{' '}
+                Computer Science and Engineering student with specialization in{' '}
                 <span className="font-bold bg-gradient-to-r from-indigo-300 via-purple-300 to-pink-300 bg-clip-text text-transparent drop-shadow-lg">
-                  passionate Frontend Developer
+                  Big Data Analytics
                 </span>{' '}
-                with a strong foundation in crafting responsive, interactive, and high-performance web applications.
-                I specialize in modern technologies including{' '}
-                <span className="font-semibold text-white">
-                  React.js, JavaScript (ES6+), HTML5, and CSS3
-                </span>
-                , complemented by styling expertise in{' '}
-                <span className="font-semibold text-cyan-300">
-                  Tailwind CSS and Bootstrap
-                </span>.
+                at Amrita Sai Institute of Science and Technology.
+                I am seeking opportunities to gain practical work experience and enhance my skills in a professional setting.
               </p>
 
               <p>
-                Driven by a love for pixel-perfect design and seamless user experiences, I continuously explore new tools and best practices to stay ahead in the fast-evolving frontend landscape. My attention to detail, combined with strong problem-solving abilities, allows me to deliver clean, maintainable, and scalable solutions that delight users and meet business objectives.
+                Eager to apply the knowledge acquired through coursework in dynamic and challenging environments, I possess strong communication, problem-solving, and teamwork abilities. Coupled with a strong work ethic and commitment to excellence, I am dedicated to continuous learning and professional growth.
               </p>
 
               <p>
-                I excel in collaborative settings, working closely with designers, backend engineers, and product teams to turn creative concepts into functional reality. Whether optimizing performance, implementing complex animations, or ensuring cross-browser compatibility, I am dedicated to excellence in every line of code I write.
+                My foundation in programming and data analytics, combined with a passion for technology, drives me to explore new tools and best practices. I am committed to delivering high-quality solutions and contributing positively to any team or project I join.
               </p>
 
               {/* Soft accent divider */}

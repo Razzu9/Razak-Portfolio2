@@ -1,25 +1,13 @@
-# Task: Create Professional Portfolio Website for Naga Veerendra Kumar Kambala
+# Portfolio Update Tasks for Abdul Razak Shaik
 
-## Plan
-- [x] Update design system with professional developer-focused color scheme
-- [x] Create portfolio page components
-  - [x] Navigation component with smooth scrolling
-  - [x] Hero section with name, title, and CTA buttons
-  - [x] Profile summary section
-  - [x] Skills section with visual cards
-  - [x] Work experience section
-  - [x] Education section
-  - [x] Languages section
-  - [x] Personality traits section
-  - [x] Contact section with form
-  - [x] Footer with social links
-- [x] Update routes to use Portfolio page
-- [x] Run lint and fix any issues
-
-## Notes
-- Single-page portfolio with smooth scrolling navigation
-- No database needed (static content)
-- Mobile-responsive design implemented
-- Professional blue/purple color scheme for developer aesthetic
-- Download resume button functionality (placeholder alert)
-- All components created and lint passed successfully
+## Tasks to Complete
+- [x] Update HeroSection.tsx: Change name, title, description, resume download path and filename
+- [x] Update ProfileSection.tsx: Replace about text with Abdul Razak's summary
+- [x] Update SkillsSection.tsx: Update skill categories to match resume skills
+- [x] Update ExperienceSection.tsx: Change title and replace experiences with projects and internship
+- [x] Update EducationSection.tsx: Update education array with Abdul Razak's degrees
+- [x] Update LanguagesSection.tsx: Update languages to English, Telugu, Hindi
+- [x] Update PersonalitySection.tsx: Update traits to reflect soft skills and hobbies
+- [x] Update ContactSection.tsx: Update contact information
+- [ ] Run development server to verify changes
+- [ ] Test resume download functionality

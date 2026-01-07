@@ -18,8 +18,8 @@ const scrollToContact = () => {
 
 const handleDownloadResume = () => {
   const link = document.createElement('a');
-  link.href = '/resume.pdf'; // Make sure your PDF is in /public/resume.pdf
-  link.download = 'Naga_Veerendra_Kumar_Kambala_Resume.pdf';
+  link.href = '/AbdulRazak resume.pdf'; // Make sure your PDF is in /public/AbdulRazak resume.pdf
+  link.download = 'Abdul_Razak_Shaik_Resume.pdf';
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
@@ -74,10 +74,10 @@ export default function HeroSection() {
                 viewport={{ once: true }}
                 className="text-4xl xl:text-6xl font-extrabold leading-tight tracking-tight"
               >
-                NAGA VEERENDRA KUMAR
+                ABDUL RAZAK
                 <br />
                 <span className="bg-gradient-to-r from-indigo-300 via-purple-300 to-pink-300 bg-clip-text text-transparent drop-shadow-2xl animate-text-gradient">
-                  KAMBALA
+                  SHAIK
                 </span>
               </motion.h1>
 
@@ -89,7 +89,7 @@ export default function HeroSection() {
                 viewport={{ once: true }}
                 className="text-2xl xl:text-4xl font-bold text-white drop-shadow-2xl"
               >
-                Frontend Developer
+                Graduated in Computer Science Engineering
               </motion.h2>
 
               {/* Tagline - Smaller & Tighter */}
@@ -100,8 +100,8 @@ export default function HeroSection() {
                 viewport={{ once: true }}
                 className="text-base xl:text-xl text-gray-200 max-w-3xl mx-auto lg:mx-0 leading-relaxed font-light"
               >
-                Building sleek, performant, and user-centric web applications with cutting-edge technologies,
-                attention to detail, and a passion for innovative design.
+                Highly motivated Computer Science Engineering student seeking opportunities to gain practical work experience,
+                enhance skills in a professional setting, and apply knowledge in dynamic environments.
               </motion.p>
 
               {/* CTA Buttons - Slightly Smaller */}
@@ -147,13 +147,14 @@ export default function HeroSection() {
               <div className="relative">
                 <div className="absolute inset-0 rounded-full bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 animate-pulse blur-xl opacity-50 scale-110" />
                 
-                <div className="relative w-80 h-80 xl:w-96 xl:h-96 rounded-full overflow-hidden border-4 border-white/20 shadow-2xl">
-                  <img
-                    src="/images/Naga.jpeg"
-                    alt="Naga Veerendra Kumar Kambala"
-                    className="w-full h-full object-cover"
+                <div className="relative w-80 h-80 xl:w-96 xl:h-96 scale-[1.09] rounded-full overflow-hidden border-4 border-white/20 shadow-2xl">
+                 <img
+                  src="/images/Razak.jpeg"
+                  alt="Abdul Razak Shaik"
+                  className="w-full h-full object-cover"
                   />
-                </div>
+                  </div>
+
 
                 <div className="absolute -top-4 -right-4 w-8 h-8 bg-indigo-500 rounded-full animate-bounce" />
                 <div className="absolute -bottom-4 -left-4 w-6 h-6 bg-purple-500 rounded-full animate-ping" />

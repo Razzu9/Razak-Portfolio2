@@ -60,7 +60,7 @@ export default function Footer() {
             >
               <div>
                 <h3 className="text-2xl xl:text-3xl font-bold bg-gradient-to-r from-indigo-300 via-purple-300 to-pink-300 bg-clip-text text-transparent drop-shadow-xl animate-text-gradient">
-                  Naga Veerendra Kumar Kambala
+                  Abdul Razak Shaik
                 </h3>
                 <p className="mt-4 text-base xl:text-lg text-gray-300 max-w-sm font-light">
                   Frontend Developer passionate about crafting immersive, responsive, and high-performance web experiences.
@@ -72,17 +72,17 @@ export default function Footer() {
                 {[
                   {
                     Icon: Linkedin,
-                    href: "https://www.linkedin.com/in/kambala-naga-veerendra-kumar-35921134a",
+                    href: "https://www.linkedin.com/in/abdul-razak-shaik-b99a44242/",
                     label: "LinkedIn"
                   },
                   {
                     Icon: Mail,
-                    href: "mailto:kambalanaga18@gmail.com",
+                    href: "mailto:razakshaik091@gmail.com",
                     label: "Email"
                   },
                   {
                     Icon: Phone,
-                    href: "tel:+916281825284",
+                    href: "tel:+916281639745",
                     label: "Phone"
                   }
                 ].map(({ Icon, href, label }) => (
@@ -146,17 +146,17 @@ export default function Footer() {
                 </p>
 
                 <a
-                  href="mailto:kambalanaga18@gmail.com"
+                  href="mailto:razakshaik091@gmail.com"
                   className="block hover:text-pink-300 transition-colors duration-300"
                 >
-                  kambalanaga18@gmail.com
+                  razakshaik091@gmail.com
                 </a>
 
                 <a
-                  href="tel:+916281825284"
+                  href="tel:+916281639745"
                   className="block hover:text-purple-300 transition-colors duration-300"
                 >
-                  +91 6281825284
+                  +91 6281639745
                 </a>
               </div>
             </motion.div>
@@ -166,7 +166,7 @@ export default function Footer() {
           <div className="pt-8 border-t border-white/10">
             <div className="flex flex-col xl:flex-row justify-between items-center gap-4 text-center xl:text-left">
               <p className="text-base text-gray-400">
-                © 2026 Naga Veerendra Kumar Kambala. All rights reserved.
+                © 2026 Abdul Razak Shaik . All rights reserved.
               </p>
               <p className="text-sm text-gray-500">
                 Crafted with passion & code

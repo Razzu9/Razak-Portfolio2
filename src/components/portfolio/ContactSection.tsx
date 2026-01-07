@@ -12,14 +12,14 @@ const contactInfo = [
   {
     icon: Phone,
     label: 'Phone',
-    value: '+91 6281825284',
-    href: 'tel:+916281825284'
+    value: '+91 6281639745',
+    href: 'tel:+916281639745'
   },
   {
     icon: Mail,
     label: 'Email',
-    value: 'kambalanaga18@gmail.com',
-    href: 'mailto:kambalanaga18@gmail.com'
+    value: 'razakshaik091@gmail.com',
+    href: 'mailto:razakshaik091@gmail.com'
   },
   {
     icon: MapPin,
@@ -31,7 +31,7 @@ const contactInfo = [
     icon: Linkedin,
     label: 'LinkedIn',
     value: 'Connect on LinkedIn',
-    href: 'https://www.linkedin.com/in/kambala-naga-veerendra-kumar-35921134a'
+    href: 'https://www.linkedin.com/in/abdul-razak-shaik-b99a44242/'
   }
 ];
 

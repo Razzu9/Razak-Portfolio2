@@ -1,35 +1,42 @@
 import { Badge } from '@/components/ui/badge';
-import { Code2, Palette, Wrench, GitBranch } from 'lucide-react';
+import { Code2, Database, Users, Lightbulb } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const skillCategories = [
   {
-    title: 'Core Technologies',
+    title: 'Frontend',
     icon: Code2,
-    skills: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'React.js'],
+    skills: ['HTML', 'CSS'],
     color: 'from-indigo-500 to-purple-500',
     glow: 'shadow-indigo-500/50',
   },
   {
-    title: 'Styling & UI',
-    icon: Palette,
-    skills: ['Tailwind CSS', 'Bootstrap', 'Responsive Design'],
+    title: 'Backend',
+    icon: Code2,
+    skills: ['Java'],
     color: 'from-purple-500 to-pink-500',
     glow: 'shadow-purple-500/50',
   },
   {
-    title: 'Tools & Workflow',
-    icon: Wrench,
-    skills: ['VS Code', 'API Integration', 'Debugging', 'Figma (Basic)'],
+    title: 'Databases',
+    icon: Database,
+    skills: ['SQL'],
     color: 'from-pink-500 to-teal-500',
     glow: 'shadow-pink-500/50',
   },
   {
-    title: 'Version Control',
-    icon: GitBranch,
-    skills: ['Git', 'GitHub', 'Branching & PRs'],
+    title: 'Other Skills',
+    icon: Lightbulb,
+    skills: ['Java', 'PHP'],
     color: 'from-teal-500 to-indigo-500',
     glow: 'shadow-teal-500/50',
+  },
+  {
+    title: 'Soft Skills',
+    icon: Users,
+    skills: ['Leadership', 'Creativity', 'Time Management', 'Communication'],
+    color: 'from-indigo-500 to-purple-500',
+    glow: 'shadow-indigo-500/50',
   },
 ];
 

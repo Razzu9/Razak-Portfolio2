@@ -73,7 +73,7 @@ export default function Navigation() {
             onClick={() => scrollToSection('#home')}
             className="relative text-3xl xl:text-4xl font-extrabold tracking-wider bg-gradient-to-r from-indigo-300 via-purple-300 to-pink-300 bg-clip-text text-transparent drop-shadow-2xl animate-text-gradient"
           >
-            NVK
+            PORTFOLIO
             <span className="absolute -inset-1 bg-gradient-to-r from-indigo-500/20 via-purple-500/20 to-pink-500/20 blur-2xl -z-10 opacity-70" />
           </motion.button>
 

@@ -3,13 +3,13 @@ import { motion } from 'framer-motion';
 
 const education = [
   {
-    institution: 'VISWABHARATHI DEGREE COLLEGE',
-    degree: 'Bachelor of Science (B.Sc)',
-    duration: '2021 - 2024',
-    type: 'Undergraduate'
+    institution: 'AMRITA SAI INSTITUTE OF SCIENCE AND TECHNOLOGY',
+    degree: 'COMPUTER SCIENCE ENGINEERING (BTECH)',
+    duration: '2021 - 2025',
+    type: 'Graduated'
   },
   {
-    institution: 'S.A.V N & V.J.R JUNIOR COLLEGE',
+    institution: 'S.A.V & N.V.J.R JUNIOR COLLEGE',
     degree: 'Intermediate (MPC)',
     duration: '2019 - 2021',
     type: 'Higher Secondary'

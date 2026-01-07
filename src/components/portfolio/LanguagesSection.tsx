@@ -4,8 +4,8 @@ import { motion } from 'framer-motion';
 
 const languages = [
   { name: 'Telugu', level: 'Native', proficiency: 100 },
-  { name: 'English', level: 'Professional', proficiency: 85 },
-  { name: 'Hindi', level: 'Basic', proficiency: 40 },
+  { name: 'English', level: 'Professional', proficiency: 90 },
+  { name: 'Hindi', level: 'Basic', proficiency: 100 },
 ];
 
 export default function LanguagesSection() {
